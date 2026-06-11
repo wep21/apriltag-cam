@@ -1,0 +1,4 @@
+# The bundled AprilTag C source in apriltag-sys uses K&R-style () prototypes,
+# which are errors under GCC's default C23 mode.
+[env]
+CFLAGS = "-std=gnu11"
